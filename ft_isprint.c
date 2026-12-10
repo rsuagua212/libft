@@ -6,7 +6,7 @@
 /*   By: rsuagua <rsuagua@student.42lisboa.com>     +#+  +:+       +#+        */
 /*                                                +#+#+#+#+#+   +#+           */
 /*   Created: 2026/10/31 00:22:49 by rsuagua           #+#    #+#             */
-/*   Updated: 2026/12/06 16:00:56 by rsuagua          ###   ########.fr       */
+/*   Updated: 2026/12/10 19:45:08 by rsuagua          ###   ########.fr       */
 /*                                                                            */
 /* ************************************************************************** */
 
@@ -18,12 +18,3 @@ int	ft_isprint(int c)
 		return (1);
 	return (0);
 }
-
-/*
-#include <stdio.h>
-int main(void)
-{
-	int result = ft_isprint('c');
-	printf("%d", result);
-	return(0);
-}*/

@@ -6,7 +6,7 @@
 /*   By: rsuagua <rsuagua@student.42lisboa.com>     +#+  +:+       +#+        */
 /*                                                +#+#+#+#+#+   +#+           */
 /*   Created: 2026/10/30 23:32:00 by rsuagua           #+#    #+#             */
-/*   Updated: 2026/10/31 00:48:52 by rsuagua          ###   ########.fr       */
+/*   Updated: 2026/12/10 19:44:44 by rsuagua          ###   ########.fr       */
 /*                                                                            */
 /* ************************************************************************** */
 
@@ -18,14 +18,3 @@ int	ft_isalnum(int c)
 		return (1);
 	return (0);
 }
-
-/*
-#include <stdio.h>
-
-int main (void)
-{
-	int	result = ft_isalnum('c');
-	printf("%d", result);
-	return 0;
-}
-*/
