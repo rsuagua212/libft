@@ -6,7 +6,7 @@
 /*   By: rsuagua <rsuagua@student.42lisboa.com>     +#+  +:+       +#+        */
 /*                                                +#+#+#+#+#+   +#+           */
 /*   Created: 2026/11/26 02:40:49 by rsuagua           #+#    #+#             */
-/*   Updated: 2026/11/26 21:49:53 by rsuagua          ###   ########.fr       */
+/*   Updated: 2026/12/10 22:18:55 by rsuagua          ###   ########.fr       */
 /*                                                                            */
 /* ************************************************************************** */
 
@@ -26,7 +26,7 @@ char	*ft_strjoin(char const *s1, char const *s2)
 	if (strjoin == NULL)
 		return (NULL);
 	ft_memcpy(strjoin, s1, s1_len);
-	ft_memcpy(strjoin + s1_len, s2, s2_len);
+	ft_memcpy(&strjoin[s1_len], s2, s2_len);
 	strjoin[s1_len + s2_len] = '\0';
 	return (strjoin);
 }

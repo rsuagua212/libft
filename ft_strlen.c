@@ -6,7 +6,7 @@
 /*   By: rsuagua <rsuagua@student.42lisboa.com>     +#+  +:+       +#+        */
 /*                                                +#+#+#+#+#+   +#+           */
 /*   Created: 2026/10/31 00:31:33 by rsuagua           #+#    #+#             */
-/*   Updated: 2026/10/31 21:52:39 by rsuagua          ###   ########.fr       */
+/*   Updated: 2026/12/10 22:16:19 by rsuagua          ###   ########.fr       */
 /*                                                                            */
 /* ************************************************************************** */
 
@@ -23,11 +23,3 @@ size_t	ft_strlen(const char *s)
 	}
 	return (i);
 }
-
-/*#include <stdio.h>
-int	main(void)
-{
-	const char *s = "hello";
-	printf("o tamanho da string é: %lu", ft_strlen(s));
-	return 0;
-}*/
