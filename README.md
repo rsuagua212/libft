@@ -12,8 +12,6 @@ This project involves coding a C library that will include numerous general purp
 
 ### Part 1 - libc functions
 
-> __*Knowing how is useful. Knowing why is powerful.* - someone, probably__
-
 obs.: The character classification functions (`ft_isalpha`, `ft_isdigit`, `ft_isalnum`, `ft_isascii` and `ft_isprint`) must return `1` if it falls into the tested class, `0` if not.
 
 | Function | Description | Return |
@@ -25,7 +23,7 @@ obs.: The character classification functions (`ft_isalpha`, `ft_isdigit`, `ft_is
 | `ft_isprint` | Checks whether `c` is a printable character. | See obs. above. |
 | `ft_memcpy` | Copies `n` bytes from memory area pointed to by `s` to memory area pointed to by `d`. The memory areas must not overlap.<br>Use `ft_memmove` if the memory areas do overlap. | Returns a pointer to the memory area `d`. |
 | `ft_memmove` | Similar to `ft_memcpy`, except it accounts for overlapped memory. | Same as `ft_memcpy`. |
-| `ft_memcmp` | Compares the first `n` bytes (each interpreted as `unsigned char`) of the memory areas `s1` and `s2`. | Returns the difference between the first different byte of `s1` and `s2`.<br>Returns `0` if the first `n` bytes of `s1` and `s2` are equal. |
+| `ft_memcmp` | Compares the first `n` bytes (each interpreted as `unsigned char`) of the memory areas `s1` and `s2`. | Returns the difference between the first different byte of `s1` and `s2`;<br>Returns `0` if the first `n` bytes of `s1` and `s2` are equal. |
 | `ft_memchr` | Locates the first occurrence of `c` in the initial `n` bytes of the memory area pointed to by `s`.<br>Both `c` and the bytes of the memory area pointed to by `s` are interpreted as `unsigned char`. | Returns a pointer to the first instance of `c` in the memory area pointed to by `s`, within the first `n` bytes;<br>Returns `NULL` if `c` is not found. |
 | `ft_memset` | Fills the first `n` bytes of the memory area pointed to by `a` with the constant byte `c`. | Returns a pointer to the memory area `a`. |
 | `ft_strlcpy` | Copies a string pointed to by `src` into a string at the buffer pointed to by `dst`.<br>A byte for the `'\0'` must be included in `dsize`. | Returns the length of `src` as if truncation didn't happen. |
@@ -37,9 +35,9 @@ obs.: The character classification functions (`ft_isalpha`, `ft_isdigit`, `ft_is
 | `ft_strncmp` | Compares at most the first `n` bytes of two strings or until a `'\0'` is reached, whichever comes first. | Same as `ft_memcmp`.  |
 | `ft_strlen` | Counts the number of bytes of the given string. | Returns the number of bytes of the given string. |
 | `ft_bzero` | Writes zeros (`'\0'`) to the memory starting at the location pointed to by `a`. | `void`. |
-| `ft_tolower` | Converts uppercase letters to lowercase. | Returns the lowercase character.<br>If `c` is not an uppercase letter, it returns `c` as is. |
-| `ft_toupper` | Converts lowercase letters to uppercase. | Returns the uppercase character.<br>If `c` is not a lowercase letter, it returns `c` as is. |
-| `ft_calloc` | Allocates memory for an array of `n` elements of `size` bytes each and returns a pointer to the allocated memory.<br>The memory is set to zero. | Returns a pointer to the allocated memory, which is suitably aligned for any type that fits into the requested `size` or less;<br>If allocation fails or there's a integer overflow, returns `NULL`.<br>If `n` or `size` is 0, it returns a unique pointer value that can later be passed to `free()` Or `NULL`. |
+| `ft_tolower` | Converts uppercase letters to lowercase. | Returns the lowercase character;<br>If `c` is not an uppercase letter, it returns `c` as is. |
+| `ft_toupper` | Converts lowercase letters to uppercase. | Returns the uppercase character;<br>If `c` is not a lowercase letter, it returns `c` as is. |
+| `ft_calloc` | Allocates memory for an array of `n` elements of `size` bytes each and returns a pointer to the allocated memory.<br>The memory is set to zero. | Returns a pointer to the allocated memory, which is suitably aligned for any type that fits into the requested `size` or less;<br>If allocation fails or there's a integer overflow, returns `NULL`;<br>If `n` or `size` is 0, it returns a unique pointer value that can later be passed to `free()` Or `NULL`. |
 | `ft_atoi` | Converts the initial portion of the string pointed to by `nptr` to `int`.<br>It does not detect errors and it does not check for overflows. | Returns the converted value;<br>Returns `0` if there's not a digit in the beginning of the string or after an initial whitespace and/or a single optional sign;<br>Undefined behaviour if the result doesn't fit in an `int`. |
 
 ### Part 2 - Additional functions
@@ -65,7 +63,7 @@ obs.: The character classification functions (`ft_isalpha`, `ft_isdigit`, `ft_is
 | `ft_lstnew` | Allocates memory using `malloc()` and returns a new node. The `content` member variable is initialized with the given parameter `content`.<br>The variable `next` is initialized to `NULL`. | Returns a pointer to the new node;<br>Returns `NULL` if allocation fails. |
 | `ft_lstadd_front` | Adds the node `new` at the beginning of the list. | `void`. |
 | `ft_lstsize` | Counts the number of nodes in the list. | Returns the number of nodes in the list. |
-| `ft_lstlast` | Finds the last node of the list. | Returns the last node of the list.<br>Returns `NULL` if the list is empty. |
+| `ft_lstlast` | Finds the last node of the list. | Returns the last node of the list;<br>Returns `NULL` if the list is empty. |
 | `ft_lstadd_back` | Adds the node `new` at the end of the list. | `void`. |
 | `ft_lstdelone` | Takes a node as parameter and frees its content using the function `del`. Frees the node itself. | `void`. |
 | `ft_lstclear` | Deletes and frees the given node and all its successors, using the function `del` and `free()`. Finally, sets the pointer to the list to `NULL`. | `void`. |

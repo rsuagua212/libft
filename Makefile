@@ -6,7 +6,7 @@
 #    By: rsuagua <rsuagua@student.42lisboa.com>     +#+  +:+       +#+         #
 #                                                 +#+#+#+#+#+   +#+            #
 #    Created: 2026/12/06 22:03:37 by rsuagua           #+#    #+#              #
-#    Updated: 2026/12/06 23:53:32 by rsuagua          ###   ########.fr        #
+#    Updated: 2026/12/10 20:13:44 by rsuagua          ###   ########.fr        #
 #                                                                              #
 #******************************************************************************#
 
@@ -27,16 +27,11 @@ all: $(NAME)
 
 $(NAME): $(OBJS)
 	ar rcs $@ $^
-#ar rcs libft.a *.o
 %.o: %.c libft.h
 	cc $(CFLAGS) -c $< -o $@
-#cc -Wall -Wextra -Werror -c *.c -o *.o
 clean:
 	rm -f $(OBJS)
-#rm -f *.o
 fclean: clean
 	rm -f $(NAME)
-#rm -f *.o libft.a
 re: fclean all
-#rm -f *.o libft.a; make
 .PHONY: all clean fclean re
