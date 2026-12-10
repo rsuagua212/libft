@@ -6,7 +6,7 @@
 /*   By: rsuagua <rsuagua@student.42lisboa.com>     +#+  +:+       +#+        */
 /*                                                +#+#+#+#+#+   +#+           */
 /*   Created: 2026/11/28 05:15:43 by rsuagua           #+#    #+#             */
-/*   Updated: 2026/11/30 02:25:18 by rsuagua          ###   ########.fr       */
+/*   Updated: 2026/12/10 20:55:55 by rsuagua          ###   ########.fr       */
 /*                                                                            */
 /* ************************************************************************** */
 
@@ -39,7 +39,7 @@ char	*ft_itoa(int n)
 
 	nmb = n;
 	nmb_len = ft_nmb_len(n);
-	if (nmb <= 0)
+	if (nmb < 0)
 		nmb = -nmb;
 	res = malloc((nmb_len + 1) * sizeof(char));
 	if (res == NULL)
